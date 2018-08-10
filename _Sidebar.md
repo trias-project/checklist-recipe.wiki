@@ -1,5 +1,5 @@
 - [[Home]]
-- [[Getting started]]
+- [[Get started]]
 - Ingredients
   - [[Code]]
   - [[Source data]]
