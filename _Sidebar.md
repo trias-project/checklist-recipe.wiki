@@ -1,0 +1,21 @@
+- [[Home]]
+- [[Getting started]]
+- Ingredients
+  - [[Code]]
+  - [[Source data]]
+  - [[Output data]]
+- Data transformation utensils
+  - [[mutate()]]
+  - [[recode()]]
+  - [[case_when()]]
+- Data preparation
+  - [[Tidy data]]
+  - [[Scientific names]]
+  - [[Taxon ranks]]
+  - [[Taxon IDs]]
+- Mapping
+  - [[Taxon core]]
+  - [[Distribution extension]]
+- [[GitHub]]
+- [[Publishing data]]
+- [[Examples]]
