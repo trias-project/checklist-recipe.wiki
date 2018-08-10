@@ -1,5 +1,3 @@
-# Get started
-
 Before you can standardize your checklist data, you will need to setup a couple of things.
 
 ## What you need first
