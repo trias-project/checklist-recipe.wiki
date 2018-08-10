@@ -26,3 +26,7 @@ Before you can standardize your checklist data, you will need to setup a couple 
     - `Project directory name`: type `checklist-recipe`
     - `Create project as subdirectory of`: browse to where you want to download your repository
 5. And `Create Project`
+
+## All done
+
+Great! The next step is to try and run the [[code]].
