@@ -25,5 +25,5 @@ In this checklist recipe, the mapping process is **sequential**:
 
 3. When all DwC terms have been added to the file, you remove the variables from the input data, which leaves you with the mapped terms only. This file is now ready to be published!
 
-
+**Add figure**
 
