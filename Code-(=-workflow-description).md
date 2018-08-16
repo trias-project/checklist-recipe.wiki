@@ -1,3 +1,4 @@
+´´´
 Should contain the following information:
 
 - Where to find the code (i.e. refer to the .Rmd file)
@@ -5,7 +6,7 @@ Should contain the following information:
   - General settings
   - Preliminary cleanup steps (mise-en-place)
   - Mapping process rationale: explain general principle (!!) 
-
+´´´
 
 # Mapping process rationale 
 
