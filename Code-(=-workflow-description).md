@@ -1,4 +1,4 @@
-´´´
+```
 Should contain the following information:
 
 - Where to find the code (i.e. refer to the .Rmd file)
@@ -6,8 +6,9 @@ Should contain the following information:
   - General settings
   - Preliminary cleanup steps (mise-en-place)
   - Mapping process rationale: explain general principle (!!) 
-´´´
-
+```
+# General settings
+# Preliminary clean-up (mise-en-place)
 # Mapping process rationale 
 
 The goal of this checklist recipe is to transform your input checklist to a Darwin Core Archive. For each generated file (taxon core or distribution extension; see _this section_ (refer to section)), you can choose which Darwin Core terms you will integrate, depending on the scope and the content of your checklist. The process of assigning the content to each of these Darwin Core terms is what we call **mapping**. The content of these mapped terms could be:
