@@ -1,21 +1,22 @@
 - [[Home]]
 - [[Get started]]
-- Ingredients
-  - [[Code]]
-  - [[Source data]]
+- Components of the recipe
+  - [[Raw data (= ingredients)]]
+  - [[Code (= workflow description)]]
   - [[Output data]]
 - Data transformation utensils
   - [[mutate()]]
   - [[recode()]]
   - [[case_when()]]
-- Data preparation
-  - [[Tidy data]]
-  - [[Scientific names]]
-  - [[Taxon ranks]]
-  - [[Taxon IDs]]
-- Mapping
-  - [[Taxon core]]
-  - [[Distribution extension]]
+- Workflow description
+  - Mise-en-place (= data preparation)
+    - [[Tidy data]]
+    - [[Scientific names]]
+    - [[Taxon ranks]]
+    - [[Taxon IDs]]
+  - Mapping process
+    - [[Taxon core]]
+    - [[Distribution extension]]
 - [[GitHub]]
 - [[Publishing data]]
 - [[Examples]]
