@@ -1,0 +1,1 @@
+Should contain more details about Darwin Core, taxon core and distribution extension
