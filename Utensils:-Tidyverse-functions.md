@@ -2,8 +2,8 @@ For **each of the three** abovementioned types of Darwin Core mapping (static, u
 
 The basic code using `mutate()` looks like this:
 
-```
-input_dataframe %<>% mutate(new_column_name = ... )
+```r
+input_dataframe %<>% mutate(new_column_name = ...)
 ```
 
 - `input_dataframe`: the dataframe containing the input data
