@@ -64,4 +64,4 @@ taxon %<>% mutate(scientificName = input_scientific_name)
 
 In our mapping recipe, we use this approach for the following Darwin Core terms:`taxonID`, `scientificName`, `kingdom`, `countryCode` and `occurrenceStatus`.
 
-Next to mapping static and unaltered fields, we here show you how to map **altered** Darwin Core fields. For the mapping of these fields, we need to introduce two new functions, both used in combination with `mutate()`: `recode()` and `case_when()`.
+Next to mapping static and unaltered fields, we want to show you how to map **altered** Darwin Core fields. For the mapping of these fields, we need to introduce two new functions, both used in combination with `mutate()`: `recode()` and `case_when`.
