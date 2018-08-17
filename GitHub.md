@@ -40,4 +40,4 @@ A pop-up window appears showing the message from `git`.
 
 [Add image git_step7.png]
 
-Close it and go to your repository on GitHub to verify everything is updated. You set up the very first steps in the world of version control. We maintained it on purpose basic. To know more, we suggest [this introduction to Git and how to use it with RStudio](https://r-bio.github.io/intro-git-rstudio/).
+Close it and go to your repository on GitHub to verify everything is updated. You set up the very first steps in the world of version control. We maintained it expressly basic. To know more, we suggest [this introduction to Git and how to use it with RStudio](https://r-bio.github.io/intro-git-rstudio/).
