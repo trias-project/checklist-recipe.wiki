@@ -1,7 +1,7 @@
 - [[Home]]
 - [[Get started]]
 - Components of the recipe
-  - [[Raw data (= ingredients)]]
+  - [[Ingredients: raw data]]
   - [[Code (= workflow description)]]
   - [[Output data]]
 - Data transformation utensils
