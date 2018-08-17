@@ -1,11 +1,11 @@
 - [[Home]]
 - [[Getting started]]
-- Workflow components
-  - [[Ingredients: raw data]]
-  - [[Instructions: R Markdown]]
-  - [[Utensils: Tidyverse functions]]
-  - [[Dinner: Darwin Core data]]
-- Workflow
+- Recipe elements
+  - Ingredients: [[Raw data]]
+  - Instructions: [[R Markdown]]
+  - Utensils: [[Tidyverse functions]]
+  - Dinner: [[Darwin Core data]]
+- Mapping script
   - Data preparation
     - [[Tidy data]]
     - [[Scientific names]]
