@@ -4,7 +4,7 @@
   - [[Ingredients: raw data]]
   - [[Instructions: R Markdown]]
   - [[Utensils: Tidyverse functions]]
-  - [[Dinner: output data]]
+  - [[Dinner: Darwin Core data]]
 - Workflow
   - Data preparation
     - [[Tidy data]]
