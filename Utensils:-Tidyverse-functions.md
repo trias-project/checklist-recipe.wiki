@@ -128,7 +128,7 @@ distribution %<>% mutate(description = recode(input_description,
   .missing = ""))
 ```
 
-## case_when
+## case_when()
 
 While `recode()` allows us to alter _specific_ values from an input variable, the tidyverse package provides another useful function with a broader application range: `case_when()`. `case_when()` allows us to map Darwin Core terms based on a **conditional statement** rather than a **fixed value** which is the case for `recode()`. This implies that `case_when()` can be used in the following mapping situations:
 
