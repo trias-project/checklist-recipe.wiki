@@ -1,4 +1,4 @@
-We use the `recode()`function from the tidyverse package to map **altered** values (relative to the input data). For these values, we use one or multipele variables from the input dataset as a _basis_ for the mapping process, but the content needs to be standardized, transformed or corrected for obvious mistakes.
+We use the `recode()`function from the tidyverse package to map **altered** values (relative to the input data). For altered values, we use one or multipele variables from the input dataset as a _basis_ for the mapping process, but the content needs to be standardized, transformed or corrected for obvious mistakes.
 
 The `recode()` function replaces one specifc value of the input variable with a new, altered value. This is a one-to-one mapping. The use of `recode()` is especially interesting in the following cases:
 
