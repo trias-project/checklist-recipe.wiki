@@ -1,6 +1,6 @@
 - [[Home]]
 - [[Getting started]]
-- Recipe elements
+- Basics
   - Ingredients: [[Raw data]]
   - Instructions: [[R Markdown]]
   - Utensils: [[Tidyverse functions]]
