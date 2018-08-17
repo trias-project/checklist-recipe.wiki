@@ -2,7 +2,7 @@
 - [[Get started]]
 - Components of the recipe
   - [[Raw data (= ingredients)]]
-  - [[Mapping description (= workflow description)]]
+  - [[Code (= workflow description)]]
   - [[Output data]]
 - Data transformation utensils
   - [[mutate()]]
