@@ -1,6 +1,6 @@
 ## Introduction
 
-All your changes can be locally _committed_ and remotely _pushed_ to the repository via `git` pane in RStudio. In this page you will learn how to do it.
+You have likely started to change the content of this repository in order to use it for mapping your own checklist. Saving the changes on your computer is important but unfortunately will not change the content of the GitHub repository. you need to _commit_ and _push_ the changes via `git` pane in RStudio. In this page you will learn shortly how to do it.
 
 ## Commit your changes
 
