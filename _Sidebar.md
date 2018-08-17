@@ -11,7 +11,7 @@
     - [[Scientific names]]
     - [[Taxon ranks]]
     - [[Taxon IDs]]
-  - Mapping process
+  - Mapping
     - [[Taxon core]]
     - [[Distribution extension]]
 - [[GitHub]]
