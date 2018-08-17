@@ -1,15 +1,12 @@
 - [[Home]]
 - [[Get started]]
-- Components of the recipe
+- Components
   - [[Ingredients: raw data]]
   - [[Instructions: code]]
+  - [[Utensils: mutate, recode, case_when]]
   - [[Dinner: output data]]
-- Data transformation utensils
-  - [[mutate()]]
-  - [[recode()]]
-  - [[case_when()]]
-- Workflow description
-  - Mise-en-place (= data preparation)
+- Workflow
+  - Data preparation
     - [[Tidy data]]
     - [[Scientific names]]
     - [[Taxon ranks]]
