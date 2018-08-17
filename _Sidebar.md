@@ -2,8 +2,8 @@
 - [[Get started]]
 - Components of the recipe
   - [[Ingredients: raw data]]
-  - [[Code (= workflow description)]]
-  - [[Output data]]
+  - [[Instructions: code]]
+  - [[Dinner: output data]]
 - Data transformation utensils
   - [[mutate()]]
   - [[recode()]]
