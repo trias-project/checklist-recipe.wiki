@@ -32,7 +32,7 @@ It is strongly suggested to commit often and make sure each commit links to a sp
 
 ## Push the changes to GitHub
 
-Our changes are still saved locally: they are not visible on GitHub! We have to `push` our changes to GitHub. To do so, we have to click `push` in the `git` pane.
+Our changes are still saved locally: they are not visible on GitHub! We have to `push` our changes to GitHub. To do so, click `Push` in the `git` pane.
 
 [Add image git_step6.png]
 
