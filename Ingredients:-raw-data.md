@@ -1,6 +1,14 @@
-The checklist template is the **basic ingredient** for our checklist recipe and can be downloaded from the [raw data folder](https://github.com/trias-project/checklist-recipe/tree/master/data/raw). The template is an Excel file (`checklist.xlsx`). We decided to use this format as it is most often used to manage datasets, despite its limitations (not open access, limited import options in R, etc.). The checklist template can be found in the worksheet `checklist`, the guidlines to complete this checklist can be found in the worksheet `README`. The checklist template now contains presence data for 12 species. This basic checklist will be used as an example to guide you through the whole checklist recipe. Of course, when generating your own checklist, you can remove the content of these rows.
+The checklist template is the **basic ingredient** for our checklist recipe and can be downloaded from the [raw data folder](https://github.com/trias-project/checklist-recipe/tree/master/data/raw). You can use this template to fill in your species presence/absence data. The completed checklist will then serve as the **raw data file**.
 
-Although the specification in the README worksheet should be sufficient to help you complete the raw checklist file, we here provide some extra guidance:
+```
+checklist template + species presence/absence data = raw data file
+```
+
+**It is extremely important to always preserve your raw data file, i.e. raw data should remain raw! This is your core and most important document to start the mapping process.**
+
+The template is an Excel file (`checklist.xlsx`). We decided to use this format as it is most often used to manage datasets, despite its limitations (not open access, limited import options in R, etc.). The checklist template can be found in the worksheet `checklist`, the guidlines to complete this checklist can be found in the worksheet `README`. The checklist template now contains presence data for 12 species. This basic checklist will be used as an example to guide you through the whole checklist recipe. Of course, when generating your own checklist, you can remove the content of these rows.
+
+Although the specification in the README worksheet should suffice to help you filling in your data, we here provide some extra guidance:
 
 ### Structure of the template:
 
