@@ -8,7 +8,7 @@ To solve this, we have developed **a template Github repository for standardizin
 
 Our recipe is based on experience we gained by publishing checklist data in the [TrIAS project](http://trias-project.be/). We hope it helps you standardize and publish your own checklist. Happy cooking!
 
-## [[Get started]]
+## [[Getting started]]
 
 ## Authors
 
