@@ -1,5 +1,5 @@
 - [[Home]]
-- [[Get started]]
+- [[Getting started]]
 - Components
   - [[Ingredients: raw data]]
   - [[Instructions: R Markdown]]
