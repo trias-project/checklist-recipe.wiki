@@ -2,8 +2,8 @@
 - [[Get started]]
 - Components
   - [[Ingredients: raw data]]
-  - [[Instructions: code]]
-  - [[Utensils: mutate, recode, case_when]]
+  - [[Instructions: R Markdown]]
+  - [[Utensils: Tidyverse functions]]
   - [[Dinner: output data]]
 - Workflow
   - Data preparation
