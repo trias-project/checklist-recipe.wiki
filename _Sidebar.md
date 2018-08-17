@@ -1,7 +1,7 @@
 - [[Home]]
 - [[Getting started]]
 - Basics
-  - Ingredients: [[Raw data]]
+  - Ingredients: [[Source data]]
   - Instructions: [[R Markdown]]
   - Utensils: [[Tidyverse functions]]
   - Dinner: [[Darwin Core data]]
