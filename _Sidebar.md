@@ -1,6 +1,6 @@
 - [[Home]]
 - [[Getting started]]
-- Components
+- Workflow components
   - [[Ingredients: raw data]]
   - [[Instructions: R Markdown]]
   - [[Utensils: Tidyverse functions]]
