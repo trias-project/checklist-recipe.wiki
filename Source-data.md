@@ -1,32 +1,28 @@
-The checklist template is the **basic ingredient** for our checklist recipe and can be downloaded from the [raw data folder](https://github.com/trias-project/checklist-recipe/tree/master/data/raw). You can use this template to fill in your species presence/absence data. The completed checklist will then serve as the **raw data file**.
+The source data is **a file with species checklist data** you want to use as input for your Darwin Core mapping and thus the basic ingredient of our recipe. Source data could be a file you started from scratch, digitized from a publication or received from someone else.
 
-```
-checklist template + species presence/absence data = raw data file
-```
+## What is checklist data?
 
-**It is extremely important to always preserve your raw data file, i.e. raw data should remain raw! This is your core and most important document to start the mapping process.**
+Checklist data is one of the four dataset classes [supported by GBIF](https://www.gbif.org/dataset-classes):
 
-The template is an Excel file (`checklist.xlsx`). We decided to use this format as it is most often used to manage datasets, despite its limitations (not open access, limited import options in R, etc.). The checklist template can be found in the worksheet `checklist`, the guidlines to complete this checklist can be found in the worksheet `README`. The checklist template now contains presence data for 12 species. This basic checklist will be used as an example to guide you through the whole checklist recipe. Of course, when generating your own checklist, you can remove the content of these rows.
+> Datasets can also provide a catalogue or list of named organisms, or taxa. While they may include additional details like local species names or specimen citations, these ‘checklists’ typically categorize information along taxonomic, geographic, and thematic lines, or some combination of the three. For example, a dataset that catalogues the Red Listed molluscs of Seychelles has distinct elements of taxonomy (the phylum Mollusca), geography (the island nation of Seychelles) and theme (species deemed imperiled by IUCN experts). Checklists function as a rapid summary or baseline inventory of taxa in a given context.
 
-Although the specification in the README worksheet should suffice to help you filling in your data, we here provide some extra guidance:
+## Good source data
 
-### Structure of the template:
+- Is [tidy](https://en.wikipedia.org/wiki/Tidy_data): each species (distribution) is a row, each attribute of that is a column. Deviation from this structure is possible, but it will complicate further processing.
 
-The checklist is a **tidy** document. This means that:
-- Each variable forms a column. 
-- Each observation forms a row. 
-- Each type of observational unit forms a table.
+    scientific_name | locality | occurrence_status
+    --- | --- | ---
+    species A | locality X | present
+    species A | locality Y | absent
+    species B | locality X | present
 
-Every deviation from this structure will hinder the further mapping process
+- Is where you manage the data. That is not always possible (e.g. if you got the file from someone else), but the shorter you keep the flow from where you manage the data to what you use as input for Darwin Core mapping, the better. At least, try to keep the structure of the source data the same between updates.
+- Is not altered for Darwin Core. We'll do that in the [[mapping script|R Markdown]]. Keep your source data raw.
 
-### Content of the checklist
+## Upload source data
 
-- For each variable, the following information is provided in the README:
-  - `specifications`: a detailed description of the content of the variable
-  - `number of values allowed`: 1 or more
-  - `obligatory`: whether inclusion of the variable in the final checklist is obligatory. This is the case for `scientific_name`, which is highlighted in yellow
-  - `controlled vocabulary`: whether the content of the variable should comply to a certain controlled vocabulary. These variables are highlighted in orange. For these variables, a dropdown menu is created in the template to present you with the different options to choose from
-  - `URL`: when applicable, the link to the controlled vocabulary
-- One observation refers to one distribution per taxon 
-- Empty values in the checklist are allowed (except for scientific_name)
+If you want to make your source data part of your repository, place it in the `data/raw` directory. We already added a file `checklist.xlsx` as an example. Of course, you are welcome to use any other file or format and figure out how to import it in R (we recommend the R package [`readr`](https://readr.tidyverse.org/)).
 
+## Template for source data
+
+If you are starting your checklist from scratch, our recipe comes with a source data template (`checklist.xlsx`) to get you started. We decided to use a Microsoft Excel file, as it is often used to manage datasets, despite its limitations (proprietary, limited import options in R, etc.). The template contains the worksheets `checklist` for your data, `README` with instructions and `controlled vocabularies` to populate dropdowns. The template contains fictional data for 12 species to test the recipe, which you can remove and replace with your own data. You are also free to adapt and change the structure of the template as you see fit, but don't forget to adapt the [[mapping script|R Markdown]] as well then.
