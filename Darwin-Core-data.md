@@ -1,1 +1,5 @@
-Should contain more details about Darwin Core, taxon core and distribution extension
+Should contain more details about Darwin Core, taxon core and distribution extension.
+
+Checklist data is one of the four dataset classes [supported by GBIF](https://www.gbif.org/dataset-classes):
+
+> Datasets can also provide a catalogue or list of named organisms, or taxa. While they may include additional details like local species names or specimen citations, these ‘checklists’ typically categorize information along taxonomic, geographic, and thematic lines, or some combination of the three. For example, a dataset that catalogues the Red Listed molluscs of Seychelles has distinct elements of taxonomy (the phylum Mollusca), geography (the island nation of Seychelles) and theme (species deemed imperiled by IUCN experts). Checklists function as a rapid summary or baseline inventory of taxa in a given context.
