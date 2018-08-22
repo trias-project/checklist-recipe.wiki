@@ -36,7 +36,7 @@ These steps are explained in the `Data preparation` section of this wiki.
 
 ### Mapping
 
-The ultimate goal of the mapping script is to transform your source checklist to a Darwin Core Archive. For both the taxon core and any of the extensions you use, you will have to choose which Darwin Core terms to include, depending on the scope and the content of your checklist. Note however, that some terms in the taxon core are required (see [GBIF data quality requirements](https://www.gbif.org/data-quality-requirements-checklists)). The process of assigning the content to each of these Darwin Core terms is what we call "mapping". The content of these mapped terms can be:
+The ultimate goal of the mapping script is to transform your source checklist to a Darwin Core Archive. This is what we call "mapping". For both the taxon core and any of the extensions you use, you will have to choose which Darwin Core terms to include and populate, depending on the scope and the content of your checklist. Note however, that some terms in the taxon core are required (see [GBIF data quality requirements](https://www.gbif.org/data-quality-requirements-checklists)). We distinguish three types of mapping:
 
 - **Static**: the value of this Darwin Core field is independent of the record in the checklist, i.e. the content of this field remains unchanged over the whole checklist. This mostly concerns metadata fields in the taxon core
 - **Unaltered** (relative to the input data): the value of this Darwin Core field is an exact copy of the corresponding field in the input data
@@ -44,13 +44,8 @@ The ultimate goal of the mapping script is to transform your source checklist to
 
 For each type of mapping, we provide examples in the section [[Tidyverse functions]], where you will also find more information on a number of functions you can use to make your mapping easy and readable.
 
-In this checklist recipe, the mapping process is **sequential**:
+Whether it is a taxon core or an extension, mapping is sequential:
 
-1. You always start the mapping process from a _copy of_ the original raw checklist to generate the core or extension file. This is good practise as you leave the original raw dataframe untouched and it allows you to return to the orginal data whenever needed. For each file you generate, you make a new copy. In this recipe, this implicates that you need two copies of `input_data`: one for the mapping of the taxon core (`taxon.csv`), and one for the mapping of the distribution extension (`distribution.csv`).
-
-2. You add the Darwin Core terms to the copied data frame one by one, using the `mutate()` function from the tidyverse package. In this way, the generated core or extension file is prolongued with one Darwin Core term for each mapping step. In this stage, the core or extension is a combination of the input data and the newly mapped Darwin Core terms.
-
-3. When all DwC terms have been added to the file, you remove the variables from the input data, which leaves you with the mapped terms only. This file is now ready to be published!
-
-**Add figure**
-
+1. You start a core or extension by copying the `input_data` to a new data frame with the name of the extension, e.g. `taxon` or `distribution`. In some cases, further processing is required to structure the data correctly, e.g. ignoring multiple distribution rows for a taxon core or transforming columns to rows for a description extension. Tidyverse functions like [`distinct()`](https://dplyr.tidyverse.org/reference/distinct.html), [`union()`](https://dplyr.tidyverse.org/reference/setops.html), [`gather()`](https://tidyr.tidyverse.org/reference/gather.html) and  [`spread()`](https://tidyr.tidyverse.org/reference/spread.html) exist to help you with this. See also [[example checklists|Examples]].
+2. We then **add** Darwin Core terms as columns to the data frame, using the `mutate()` function. That way, your data frame contains the original data and the newly added Darwin Core term, allowing to compare between those.
+3. When all Darwin Core terms have been added to the data frame, we remove the columns from `input_data`, which leaves you with the mapped terms only. We write this data frame to a `.csv` file, which can then be [[uploaded to an IPT|Publishing data]] for publication.
