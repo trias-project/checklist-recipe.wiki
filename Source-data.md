@@ -1,10 +1,8 @@
 The source data is a **file with species checklist data** you want to use as input for your Darwin Core mapping and thus the basic ingredient of our recipe. Source data could be a file you started from scratch, digitized from a publication or received from someone else.
 
-## What is checklist data?
+## Directory in the recipe
 
-Checklist data is one of the four dataset classes [supported by GBIF](https://www.gbif.org/dataset-classes):
-
-> Datasets can also provide a catalogue or list of named organisms, or taxa. While they may include additional details like local species names or specimen citations, these ‘checklists’ typically categorize information along taxonomic, geographic, and thematic lines, or some combination of the three. For example, a dataset that catalogues the Red Listed molluscs of Seychelles has distinct elements of taxonomy (the phylum Mollusca), geography (the island nation of Seychelles) and theme (species deemed imperiled by IUCN experts). Checklists function as a rapid summary or baseline inventory of taxa in a given context.
+If you want to make your source data part of your repository, place it in the `data/raw` directory. We already added a file `checklist.xlsx` as an example. Of course, you are welcome to use any other file or format and figure out how to import it in R (we recommend the R package [`readr`](https://readr.tidyverse.org/)).
 
 ## Good source data
 
@@ -18,10 +16,6 @@ Checklist data is one of the four dataset classes [supported by GBIF](https://ww
 
 - Is where you manage the data. That is not always possible (e.g. if you got the file from someone else), but the shorter you keep the flow from where you manage the data to what you use as input for Darwin Core mapping, the better. At least, try to keep the structure of the source data the same between updates.
 - Is not altered for Darwin Core. We'll do that in the [[mapping script|R Markdown]]. Keep your source data raw.
-
-## Upload source data
-
-If you want to make your source data part of your repository, place it in the `data/raw` directory. We already added a file `checklist.xlsx` as an example. Of course, you are welcome to use any other file or format and figure out how to import it in R (we recommend the R package [`readr`](https://readr.tidyverse.org/)).
 
 ## Template for source data
 
