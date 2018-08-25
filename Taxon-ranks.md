@@ -18,4 +18,4 @@ var.
 sp.
 subsp.
 
-where `sp.`stands for species, `var.` for variety and `subsp.` for `subspecies`.
+where `sp.`stands for species, `var.` for variety and `subsp.` for subspecies.
