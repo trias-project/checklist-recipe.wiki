@@ -10,11 +10,11 @@ Information deviating from these criteria could imply that the scientific name i
 
 The `type` field indicates whether or not the scientific name is truly scientific (`type = SCIENTIFIC`) or e.g. whether it is not a scientificname of any kind (`type = NO_NAME`). It is important to understand that scientific names deviating from the above criteria are not necessarily incorrect scientific names: name parser just gives you a (very) good idea about which names could be wrong.
 
-The `parsed` and `parsedpartially` field indicates whether or not the name parser has parsed the full scientific name, which is not alwas the case. This could be due to spelling errors or when taxonomic, nomenclatural or identification notes are added to the end of the name. In these cases the name will only be parsed partially (`parsedpartially = TRUE`) or not at all (`parsed = FALSE`).
+The `parsed` and `parsedpartially` field indicates whether or not the name parser has parsed the full scientific name, which is not always the case. This could be due to spelling errors or when taxonomic, nomenclatural or identification notes are added to the end of the name. In these cases the name will only be parsed partially (`parsedpartially = TRUE`) or not at all (`parsed = FALSE`).
 
 Some examples:
 
-1. Applying `nameparser` to `Acmella agg.` would return the following information:
+Applying `nameparser` to `Acmella agg.` would return the following information:
 
 scientificname | type | genusorabove | parsed | parsedpartially | canonicalname | canonicalnamewithmarker | canonicalnamecomplete | rankmarker
 --- | --- | --- | --- | --- | --- | --- | --- | ---
@@ -22,7 +22,7 @@ Acmella agg. | INFORMAL | Acmella | TRUE | FALSE | Acmella | Acmella | Acmella |
 
 Here, the output indicates that `Acmella agg.` is a scientific name with some informal addition (`type = "INFORMAL"`). The decision whether or not to implement changes for this name is up to the author of the checklist.
 
-2.  In the case of the species `AseroÙ rubra`, the nameparser returns:
+In the case of the species `AseroÙ rubra`, the nameparser returns:
 
 scientificname | type | genusorabove | parsed | parsedpartially | canonicalname | canonicalnamewithmarker | canonicalnamecomplete | rankmarker
 --- | --- | --- | --- | --- | --- | --- | --- | ---
