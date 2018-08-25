@@ -15,6 +15,7 @@ The `parsed` and `parsedpartially` field indicates whether or not the name parse
 Some examples:
 
 1. Applying `nameparser` to `Acmella agg.` would return the following information:
+
 scientificname | type | genusorabove | parsed | parsedpartially | canonicalname | canonicalnamewithmarker | canonicalnamecomplete | rankmarker
 --- | --- | --- | --- | --- | --- | --- | --- | ---
 Acmella agg. | INFORMAL | Acmella | TRUE | FALSE | Acmella | Acmella | Acmella | agg.
@@ -22,6 +23,7 @@ Acmella agg. | INFORMAL | Acmella | TRUE | FALSE | Acmella | Acmella | Acmella |
 Here, the output indicates that `Acmella agg.` is a scientific name with some informal addition (`type = "INFORMAL"`). The decision whether or not to implement changes for this name is up to the author of the checklist.
 
 2.  In the case of the species `AseroÙ rubra`, the nameparser returns:
+
 scientificname | type | genusorabove | parsed | parsedpartially | canonicalname | canonicalnamewithmarker | canonicalnamecomplete | rankmarker
 --- | --- | --- | --- | --- | --- | --- | --- | ---
 AseroÙ rubra | SCIENTIFIC | Asero | Ù | TRUE | TRUE | Asero | Asero | Asero Ù
