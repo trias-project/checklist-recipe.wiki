@@ -18,4 +18,4 @@ kingdom |  |
 taxonRank | required | [Taxonomic Rank GBIF Vocabulary](https://rs.gbif.org/vocabulary/gbif/rank.xml) recommended
 nomenclaturalCode |  | 
 
-For the full list of terms with their definitiaion and examples and additional information, check the [Darwin Core Taxon page](https://rs.gbif.org/core/dwc_taxon_2015-04-24.xml).
+For the full list of terms with terms' definition, examples and additional information, check the [Darwin Core Taxon page](https://rs.gbif.org/core/dwc_taxon_2015-04-24.xml).
