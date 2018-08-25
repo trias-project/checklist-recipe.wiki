@@ -1,4 +1,4 @@
-Taxon rank is not always easy to retrieve. The [GBIF nameparser](https://www.gbif.org/tools/name-parser) used for checking scientific names (see [scientific names](./Scientific-names.md)) can help to retrieve taxon rank information in case of species and below. You can find the taxon rank in column `rankmarker`. For example:
+Taxon rank is not always easy to retrieve. The [GBIF nameparser](https://www.gbif.org/tools/name-parser) used for checking scientific names (see [scientific names](./Scientific-names.md)) can help to retrieve taxon rank information in case of species or below. You can find the taxon rank in column `rankmarker`. For example:
 
 ```r
 rgbif::parsenames(
