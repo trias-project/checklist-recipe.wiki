@@ -1,6 +1,11 @@
-Many checklists contain information related to species distribution. The Darwin Core terms for the distribution extension can be foud on the [GBIF Resources Species Distribution page](http://rs.gbif.org/extension/gbif/1.0/distribution.xml). Species distribution contains typically:
+Many checklists contain information related to species distribution. Species distribution contains, typically, the following terms:
 
-- Geographical information, `locality` (e.g. _Bariloche, 25 km NNE via Ruta Nacional 40 (=Ruta 237)_), `countryCode` (e.g. _US_, _BE_, _FR_)
-- Information about how frequent the species occurs, `occurrenceStatus` (e.g. _present_, _rare_, _absent_)
-- Threat status as defined by IUCN, `threatStatus` (e.g. _EX_, _EW_, _CR_)
-- Description whether the organism occurs natively, is introduced or cultivated, `esatblishmentMeans` (e.g. _introduced_)
+term | mapping | example | remarks
+
+locality | free form | Flemish Region | 
+countryCode | recommended [ISO 3166-1-alpha-2](http://www.nationsonline.org/oneworld/country_code_list.htm) country codes| BE |  
+occurrenceStatus | recommended [GBIF controlled vocabulary](https://rs.gbif.org/vocabulary/gbif/occurrence_status.xml) | present | 
+threatStatus | recommended [IUCN threat status vocabulary](http://rs.gbif.org/vocabulary/iucn/threat_status.xml) | endangered | in case of endangered species
+esatblishmentMeans | recommended [GBIF controlled vocabulary](http://rs.gbif.org/vocabulary/gbif/establishment_means.xml) | introduced | in case of alien species
+
+The complete Darwin Core terms for the distribution extension can be found on the [GBIF Resources Species Distribution page](http://rs.gbif.org/extension/gbif/1.0/distribution.xml).
