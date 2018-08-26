@@ -6,9 +6,7 @@ You have likely started to change the content of this repository in order to use
 
 All changes to the original repository are listed in the `git` pane. In the example below the input checklist `my_checklist.xlsx` in `data/raw` has been added and the mapping file `dwc_mapping.Rmd` in `src` has been modified.
 
-<a data-flickr-embed="true"  href="https://www.flickr.com/photos/damiano-oldoni/9786060525/in/dateposted-public/" title="IDEA sensors"><img src="https://farm8.staticflickr.com/7375/9786060525_6273c7789b_b.jpg" width="640" height="233" alt="IDEA sensors"></a>
-
-![test](https://farm8.staticflickr.com/7375/9786060525_6273c7789b_b.jpg)
+![image_it_step1.png](https://farm2.staticflickr.com/1880/42463365410_6202e346e9_z.jpg)
 
 It is strongly suggested to commit often and make sure each commit links to a specific change/problem. In our example, we make two commits: one for adding the checklist file, one for modifying the Darwin Core mapping.
 
@@ -16,7 +14,7 @@ It is strongly suggested to commit often and make sure each commit links to a sp
 
 1. Stage the new file with checkbox and click `Commit`.
 
-[Add image git_step2.png]
+![Add image git_step2.png](https://farm2.staticflickr.com/1888/44271251591_34c74e8ef7_z.jpg)
 
 2. Add a commit message and click `Commit`. The commit message is composed of a title and an optional description, divided by an empty line.
 
