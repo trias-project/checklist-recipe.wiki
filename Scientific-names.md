@@ -8,7 +8,7 @@ Rather than manually verifying if names in a dataset are well-formed, we can use
 parsed_names <- input_data %>%
   distinct(input_scientific_name) %>% # Remove duplicate names: we only need to parse each name once
   pull() %>%                          # Transform dataframe to vector: parsenames() needs a vector of names
-  parsenames()                        # Parse names
+  rgbif::parsenames()                 # Parse names
 ```
 
 The name parser will dissect the name into its components and return the following values for a well-formed name:
