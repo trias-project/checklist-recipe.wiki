@@ -1,15 +1,19 @@
-Taxon rank is not always easy to retrieve. The [GBIF nameparser](https://www.gbif.org/tools/name-parser) used for checking scientific names (see [scientific names](./Scientific-names.md)) can help to retrieve taxon rank information in case of species or below. You can find the taxon rank in column `rankmarker`. For example:
+Identifying the taxon rank (a [required Darwin Core term](https://www.gbif.org/data-quality-requirements-checklists)) from a list of scientific names can be tedious.
+
+## GBIF name parser
+
+Luckily, the [GBIF name parser](https://www.gbif.org/tools/name-parser) we used for checking [[scientific names]] can be used to retrieve taxon rank information as well, at least for ranks of species or below. It is provided in the column `rankmarker`. For example:
 
 ```r
-rgbif::parsenames(
-    c("Leucosolenia botryoides", 
-      "Leucosolenia botryoides var. variabilis (Haeckel, 1870)", 
-      "Synchaeta lakowitziana", 
-      "Synchaeta lakowitziana subsp. arctica De Smet, 1930") %>%
+rgbif::parsenames(c(
+    "Leucosolenia botryoides", 
+    "Leucosolenia botryoides var. variabilis (Haeckel, 1870)", 
+    "Synchaeta lakowitziana", 
+    "Synchaeta lakowitziana subsp. arctica De Smet, 1930") %>%
   select(rankmarker)
 ```
 
-will return:
+Will return:
 
 | rankmarker | 
 | --- |
@@ -18,4 +22,4 @@ var.
 sp.
 subsp.
 
-where `sp.`stands for species, `var.` for variety and `subsp.` for subspecies.
+Where `sp.` stands for species, `var.` for variety and `subsp.` for subspecies. We can map this information to the [Taxonomic Rank GBIF Vocabulary](http://rs.gbif.org/vocabulary/gbif/rank_2015-04-24.xml) using the `recode()` function (see [[Tidyverse functions]]). Taxon ranks of names above the species rank will need to be added on a one-by-one or conditional basis, e.g. a `case_when()` function.
