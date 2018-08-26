@@ -1,4 +1,4 @@
-`taxonRank` is a [required Darwin Core term](https://www.gbif.org/data-quality-requirements-checklists). When not present in the source data, retrieving it from a list of scientific names can be tedious.
+`taxonRank` is a [required Darwin Core term](https://www.gbif.org/data-quality-requirements-checklists) for checklists. When not present in the source data, retrieving it from a list of scientific names can be tedious.
 
 ## GBIF name parser
 
