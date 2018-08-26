@@ -1,7 +1,7 @@
 Many checklists contain information related to species distribution. Species distribution contains, typically, the following terms:
 
 term | mapping | example | remarks
-
+--- | --- | --- | ---
 locality | free form | Flemish Region | 
 countryCode | recommended [ISO 3166-1-alpha-2](http://www.nationsonline.org/oneworld/country_code_list.htm) country codes| BE |  
 occurrenceStatus | recommended [GBIF controlled vocabulary](https://rs.gbif.org/vocabulary/gbif/occurrence_status.xml) | present | 
