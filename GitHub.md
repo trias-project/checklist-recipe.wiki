@@ -8,6 +8,8 @@ All changes to the original repository are listed in the `git` pane. In the exam
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/damiano-oldoni/9786060525/in/dateposted-public/" title="IDEA sensors"><img src="https://farm8.staticflickr.com/7375/9786060525_6273c7789b_b.jpg" width="640" height="233" alt="IDEA sensors"></a>
 
+![test](https://farm8.staticflickr.com/7375/9786060525_6273c7789b_b.jpg)
+
 It is strongly suggested to commit often and make sure each commit links to a specific change/problem. In our example, we make two commits: one for adding the checklist file, one for modifying the Darwin Core mapping.
 
 ### Add new file 
