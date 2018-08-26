@@ -19,4 +19,4 @@ term | mapping | example
 [taxonRank](http://rs.tdwg.org/dwc/terms/taxonRank) | [Taxonomic Rank GBIF Vocabulary](https://rs.gbif.org/vocabulary/gbif/rank.xml) recommended | species
 [nomenclaturalCode](http://rs.tdwg.org/dwc/terms/nomenclaturalCode) | free form | ICZN
 
-For the full list of terms with definition, examples and additional information, check the [Darwin Core Taxon page](https://rs.gbif.org/core/dwc_taxon_2015-04-24.xml).
+For the full list of terms with definition, examples and additional information, check the [GBIF Resources Taxon Core page](https://rs.gbif.org/core/dwc_taxon_2015-04-24.xml).
