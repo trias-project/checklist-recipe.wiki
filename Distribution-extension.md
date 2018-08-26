@@ -12,7 +12,7 @@ term | mapping | example
 [occurrenceStatus](http://rs.tdwg.org/dwc/terms/occurrenceStatus) | [vocabulary](https://rs.gbif.org/vocabulary/gbif/occurrence_status.xml) | `present`
 threatStatus | [vocabulary](http://rs.gbif.org/vocabulary/iucn/threat_status.xml) (mainly for red list species) | `endangered`
 [establishmentMeans](http://rs.tdwg.org/dwc/terms/establishmentMeans) | [vocabulary](http://rs.gbif.org/vocabulary/gbif/establishment_means.xml) (mainly for alien species) | `introduced`
-[source](http://purl.org/dc/terms/source) | a citation | `Verreycken et al. 2018`
+[source](http://purl.org/dc/terms/source) | a citation | `Verreycken et al. 2018`
 [occurrenceRemarks](http://rs.tdwg.org/dwc/terms/occurrenceRemarks) | free form | `based on citizen science observations`
 
 For the full list of terms and definitions, see [Species Distribution](https://rs.gbif.org/extension/gbif/1.0/distribution.xml).
