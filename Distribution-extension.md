@@ -1,11 +1,15 @@
-Many checklists contain information related to species distribution. Species distribution contains, typically, the following terms:
+The distribution extension is [defined](https://rs.gbif.org/extension/gbif/1.0/distribution.xml) as:
 
-term | mapping | example | remarks
---- | --- | --- | ---
-locality | free form | Flemish Region | 
-countryCode | recommended [ISO 3166-1-alpha-2](http://www.nationsonline.org/oneworld/country_code_list.htm) country codes| BE |  
-occurrenceStatus | recommended [GBIF controlled vocabulary](https://rs.gbif.org/vocabulary/gbif/occurrence_status.xml) | present | 
-threatStatus | recommended [IUCN threat status vocabulary](http://rs.gbif.org/vocabulary/iucn/threat_status.xml) | endangered | in case of endangered species
-esatblishmentMeans | recommended [GBIF controlled vocabulary](http://rs.gbif.org/vocabulary/gbif/establishment_means.xml) | introduced | in case of alien species
+> Geographic distribution of a taxon
 
-The complete Darwin Core terms for the distribution extension can be found on the [GBIF Resources Species Distribution page](http://rs.gbif.org/extension/gbif/1.0/distribution.xml).
+It allows to express where a species occurs (on a broad geographic scale, e.g. for a country) and what status it has there. A single taxon can have multiple distribution records. The extension contains a mix of Darwin Core and other terms. Depending on the source data, we recommend to use the following terms:
+
+term | mapping | example
+--- | --- | ---
+[locality](http://rs.tdwg.org/dwc/terms/locationID) | free form | `Flemish Region`
+[countryCode](http://rs.tdwg.org/dwc/terms/countryCode) | [vocabulary](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) | `BE`
+[occurrenceStatus](http://rs.tdwg.org/dwc/terms/occurrenceStatus) | [vocabulary](https://rs.gbif.org/vocabulary/gbif/occurrence_status.xml) | `present`
+threatStatus | [vocabulary](http://rs.gbif.org/vocabulary/iucn/threat_status.xml) (mainly for red list species) | `endangered`
+[establishmentMeans](http://rs.tdwg.org/dwc/terms/establishmentMeans) | [vocabulary](http://rs.gbif.org/vocabulary/gbif/establishment_means.xml) (mainly for alien species) | `introduced`
+
+For the full list of terms and definitions, see [Species Distribution](https://rs.gbif.org/extension/gbif/1.0/distribution.xml).
