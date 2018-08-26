@@ -1,22 +1,21 @@
-The taxon core is the _core_ of any checklist. It is defined as 
+The taxon core is the _core_ of any checklist. It is [defined](http://rs.gbif.org/core/dwc_taxon_2015-04-24.xml) as:
 
-> the category of information pertaining to taxonomic names, taxon name usages, or taxon concepts.
+> The category of information pertaining to taxonomic names, taxon name usages, or taxon concepts.
 
-It contains _record-level_ terms with dataset metadata and specific taxonomic information. Depending on the content of the raw data, we suggest to use the following terms:
+It contains _record-level_ and _Taxon_ Darwin Core terms. Depending on the source data, we recommend to use the following terms:
 
 term | mapping | example
 --- | --- | ---
-[language](http://rs.tdwg.org/dwc/terms/dcterms:language) | static value | English
-[license](http://rs.tdwg.org/dwc/terms/dcterms:license) | static value | http://creativecommons.org/publicdomain/zero/1.0/
-[rightsHolder](http://rs.tdwg.org/dwc/terms/dcterms:rightsHolder) | static value | INBO
-[accessRights](http://tdwg.github.io/dwc/terms/index.htm#dcterms:accessRights) | static value | http://www.inbo.be/en/norms-for-data-use
-[institutionCode](http://rs.tdwg.org/dwc/terms/institutionCode) | static value | INBO
-[datasetID](http://rs.tdwg.org/dwc/terms/datasetID) | static value | https://doi.org/10.15468/wtda1m
-[datasetName](http://rs.tdwg.org/dwc/terms/datasetName) | static value | Checklist of non-native freshwater fishes in Flanders, Belgium
-[taxonID](http://rs.tdwg.org/dwc/terms/taxonID) | unique identifier | alien-fishes-checklist:taxon:dec8ee68b3fae146c056b4972e3e6b83 
-[scientificName](http://rs.tdwg.org/dwc/terms/scientificName) | free form | Acipenser baeri
-[kingdom](http://rs.tdwg.org/dwc/terms/kingdom) | free form | Animalia
-[taxonRank](http://rs.tdwg.org/dwc/terms/taxonRank) | [Taxonomic Rank GBIF Vocabulary](https://rs.gbif.org/vocabulary/gbif/rank.xml) recommended | species
-[nomenclaturalCode](http://rs.tdwg.org/dwc/terms/nomenclaturalCode) | free form | ICZN
+[language](http://rs.tdwg.org/dwc/terms/dcterms:language) | [vocabulary](https://en.wikipedia.org/wiki/ISO_639-1), static | `en`
+[license](http://rs.tdwg.org/dwc/terms/dcterms:license) | URL, static | `http://creativecommons.org/publicdomain/zero/1.0/`
+[rightsHolder](http://rs.tdwg.org/dwc/terms/dcterms:rightsHolder) | abbreviation, static | `INBO`
+[datasetID](http://rs.tdwg.org/dwc/terms/datasetID) | DOI, static | `https://doi.org/10.15468/xvuzfh`
+[institutionCode](http://rs.tdwg.org/dwc/terms/institutionCode) | abbreviation, static (inclusion of this term is [pending](https://github.com/gbif/rs.gbif.org/issues/20)) | `INBO`
+[datasetName](http://rs.tdwg.org/dwc/terms/datasetName) | title, static | `Checklist of non-native freshwater fishes in Flanders, Belgium`
+[taxonID](http://rs.tdwg.org/dwc/terms/taxonID) | unique identifier (see [[Taxon IDs]]) | `alien-fishes-checklist:taxon:dec8ee68b3fae146c056b4972e3e6b83`
+[scientificName](http://rs.tdwg.org/dwc/terms/scientificName) | well-formed name (see [[Scientific names]]) | `Acipenser baeri`
+[kingdom](http://rs.tdwg.org/dwc/terms/kingdom) | one of the kingdoms | `Animalia`
+[taxonRank](http://rs.tdwg.org/dwc/terms/taxonRank) | [vocabulary](https://rs.gbif.org/vocabulary/gbif/rank_2015-04-24.xml) (see [[Taxon ranks]]) | `species`
+[nomenclaturalCode](http://rs.tdwg.org/dwc/terms/nomenclaturalCode) | abbreviation, static | `ICZN`
 
-For the full list of terms with definition, examples and additional information, check the [GBIF Resources Taxon Core page](https://rs.gbif.org/core/dwc_taxon_2015-04-24.xml).
+For the full list of terms and definitions, see [Darwin Core Taxon](https://rs.gbif.org/core/dwc_taxon_2015-04-24.xml).
