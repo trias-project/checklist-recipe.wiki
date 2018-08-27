@@ -8,10 +8,14 @@ To solve this, we have developed **a template Github repository for standardizin
 
 Our recipe is based on experience we gained by publishing checklist data for the [TrIAS project](http://trias-project.be/). We hope it helps you standardize and publish your own checklist. Happy cooking!
 
-## [[Getting started]]
+### ☞ [[Getting started]] 
 
-## Authors
+## Contributors
 
 - Lien Reyserhove
 - Damiano Oldoni
 - Peter Desmet
+
+## License
+
+[Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/) for all content on this wiki.
