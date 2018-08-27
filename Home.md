@@ -18,4 +18,4 @@ Our recipe is based on experience we gained by publishing checklist data for the
 
 ## License
 
-[Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/) for all content on this wiki.
+Content in this wiki is licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
