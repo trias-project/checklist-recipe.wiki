@@ -1,5 +1,25 @@
 In our mapping script, we try to stick to the `tidyverse` R package when using **functions to explore and transform data**. Tidyverse functions work well together and keeps the code readable. For mapping data to Darwin Core, we noticed you can mostly get by with just three functions: `mutate()`, `recode()` and `case_when()`, which are discussed below. To learn more about the other Tidyverse functions used in the [[mapping script|R Markdown]], check the [tidyverse documentation]() or type `?function_name` in your R Studio console.
 
+## A quick word about piping
+
+Piping means using the _pipe operator_ `%>%`, shortly called _pipe_. Its usage is straightforward and highly increases code readability.
+
+`input_data %>% function(params)` is  a [shorter and more readable way](https://datacarpentry.org/R-ecology-lesson/03-dplyr.html#pipes) of writing `function(input_data, params)`
+
+Pipe lets you take the output of one function and send it directly to the next:
+
+```r
+input_data %>% 
+  function1(params1) %>% 
+  function2(params2)
+```
+
+perfectly equivalent of classic R nested functions: 
+
+```r
+function2(function1(input_data, params1), params2)
+```
+
 ## mutate()
 
 [`mutate()`]() adds or updates a column to your dataframe. We use it to **add a new Darwin Core term** to our data frame and populate it with one or more values. To allow comparison between the source data and the Darwin Core terms, we do not _update_ columns.
@@ -42,7 +62,7 @@ taxon %<>% mutate(scientificName = input_scientific_name)
 
 ### Mapping altered values
 
-If you want to standardize, correct or combine the source data before mapping it to a Darwin Core term, you can will have to write an expression in your `mutate()` function to do that. A simple example is concatenating the values from two columns together:
+If you want to standardize, correct or combine the source data before mapping it to a Darwin Core term, you will have to write an expression in your `mutate()` function to do that. A simple example is concatenating the values from two columns together:
 
 ```r
 taxon %<>% mutate(scientificName = paste(input_genus, input_species))
@@ -71,7 +91,7 @@ input_data %<>% mutate(input_scientific_name = recode(input_scientific_name,
 ))
 ```
 
-In the above example we correct the typo `AseroÙ rubra` to `Asero rubra`. All the other `input_scientific_names` are left untouched (we did not use the `.default` parameter). Here we also _overwrite_ the column `input_scientific_name` with the recoded values, as we will use that column as the bases for our [[taxonIDs]].
+In the above example we correct the typo `AseroÙ rubra` to `Asero rubra`. All the other `input_scientific_names` are left untouched (we did not use the `.default` parameter). Here we also _overwrite_ the column `input_scientific_name` with the recoded values, as we will use that column as the bases for our [[Taxon IDs|Taxon-IDs]].
 
 Add comments to explain why you recoded some values:
 
@@ -106,7 +126,7 @@ input_data %<>% mutate(darwin_core_term = case_when(
 ))
 ```
 
-You can read this as: if `conditional_statement_1` is true then map to `dwc_value_1`, if `conditional_statement_2` is true then map to `dwc_value_2`, and else map to `dwc_value_3`.
+You can read this as: if `conditional_statement_1` is true then map to `dwc_value_1`, if `conditional_statement_2` is true then map to `dwc_value_2`, else map to `dwc_value_3`.
 
 ### Use multiple input values
 
@@ -122,4 +142,3 @@ distribution %<>% mutate(locality = case_when(
 ```
 
 In the above example we populate the Darwin Core term `locality` with information from the `input_locality` if that is not empty (`!is.na`). Otherwise, we use specific `input_country_code`s to map to a country name. In the other cases (e.g. another `input_country_code`) we leave `location` empty (`TRUE ~ ""`). Note how we used two input columns (`input_locality` and `input_country_code`) for this mapping.
-
