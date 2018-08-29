@@ -20,7 +20,7 @@ count(group_by(taxon, input_kingdom))
 
 ## mutate()
 
-[`mutate()`](https://dplyr.tidyverse.org/reference/mutate.html) adds or updates a column to your dataframe. We use it to **add a new Darwin Core term** to our data frame and populate it with one or more values. To allow comparison between the source data and the Darwin Core terms, we do not _update_ columns.
+[`mutate()`](https://dplyr.tidyverse.org/reference/mutate.html) adds or updates a column to your dataframe. You use it to **add a new Darwin Core term** to your data frame and populate it with one or more values. To allow comparison between the source data and the Darwin Core terms, do not _update_ columns.
 
 The basic code for `mutate()` looks like this:
 
@@ -33,7 +33,7 @@ With:
 - `input_data`: a data frame with your input data, i.e. the source checklist data
 - `%<>%`:  a [shorter way](https://cran.r-project.org/web/packages/magrittr/vignettes/magrittr.html) of writing `input_data <- input_data %>% ...`
 - `mutate()`: a function to add or update a column
-- `new_column_name`: a name of the column you want to add to the dataframe, i.e. the Darwin Core term. If this were an existing column name, it would _update_ that column, which we want to avoid. That is also why we prefix all source column names with `input_`, so we don't accidentaly update one of these if we add a Darwin Core term of the same name.
+- `new_column_name`: a name of the column you want to add to the dataframe, i.e. the Darwin Core term. If this were an existing column name, it would _update_ that column, which you want to avoid. That is also why you prefix all source column names with `input_`, so you don't accidentally update one of these if you add a Darwin Core term of the same name.
 - `…`: the value(s) to populate this new column with, whether these are static, unaltered or altered
 
 ### Mapping static values
@@ -89,7 +89,7 @@ input_data %<>% mutate(input_scientific_name = recode(input_scientific_name,
 ))
 ```
 
-In the above example we correct the typo `AseroÙ rubra` to `Asero rubra`. All the other `input_scientific_names` are left untouched (we did not use the `.default` parameter). Here we also _overwrite_ the column `input_scientific_name` with the recoded values, as we will use that column as the bases for our [[Taxon IDs|Taxon-IDs]].
+In the above example the typo `AseroÙ rubra` is corrected to `Asero rubra`. All the other `input_scientific_name`s are left untouched (the `.default` parameter is not used). Here the column `input_scientific_name` is _overwritten_ with the recoded values, as that column will be used as the basis for [[Taxon IDs|Taxon-IDs]].
 
 Add comments to explain why you recoded some values:
 
@@ -110,7 +110,7 @@ taxon %<>% mutate(taxonRank = recode(input_rankmarker,
 ))
 ```
 
-In the above example we map our `input_rankmarker` to the [GBIF vocabulary for taxon ranks](). Any input value we haven't defined, will be left empty (`.default = ""`).
+In the above example the `input_rankmarker` is mapped to the [GBIF vocabulary for taxon ranks](http://rs.gbif.org/vocabulary/gbif/rank_2015-04-24.xml). Any input value that wasn't defined, will be left empty (`.default = ""`).
 
 ## case_when()
 
@@ -139,4 +139,4 @@ distribution %<>% mutate(locality = case_when(
 ))
 ```
 
-In the above example we populate the Darwin Core term `locality` with information from the `input_locality` if that is not empty (`!is.na`). Otherwise, we use specific `input_country_code`s to map to a country name. In the other cases (e.g. another `input_country_code`) we leave `location` empty (`TRUE ~ ""`). Note how we used two input columns (`input_locality` and `input_country_code`) for this mapping.
+In the above example the Darwin Core term `locality` is populated with information from the `input_locality` if that is not empty (`!is.na`). Otherwise, the specific `input_country_code`s is mapped to a country name. In the other cases (e.g. another `input_country_code`) the `location` is left empty (`TRUE ~ ""`). Note how two input columns (`input_locality` and `input_country_code`) are used for this mapping.
