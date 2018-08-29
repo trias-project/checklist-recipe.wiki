@@ -86,7 +86,7 @@ Note: to later open the project in RStudio, browse to the repository directory o
 
 ### Run code
 
-1. We will use a number of R packages, which you will need to install first. Copy/paste the following in your R Studio Console:
+1. You will use a number of R packages, which you will need to install first. Copy/paste the following in your R Studio Console:
 
     ```r
     install.packages(c("tidyverse", "magrittr", "here", "janitor", "readxl", "digest", "rgbif"))
