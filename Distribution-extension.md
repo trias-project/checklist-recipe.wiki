@@ -15,4 +15,4 @@ threatStatus | [vocabulary](http://rs.gbif.org/vocabulary/iucn/threat_status.xml
 [source](http://purl.org/dc/terms/source) | a citation | `Verreycken et al. 2018`
 [occurrenceRemarks](http://rs.tdwg.org/dwc/terms/occurrenceRemarks) | free form | `based on citizen science observations`
 
-For the full list of terms and definitions, see [Species Distribution](https://rs.gbif.org/extension/gbif/1.0/distribution.xml).
+For the full list of terms and definitions, see [Species Distribution](https://rs.gbif.org/extension/gbif/1.0/distribution.xml). For detailed information on how to publish a Darwin Core Archive checklist, see the GBIF [Best Practices in Publishing Species Checklists](https://github.com/gbif/ipt/wiki/BestPracticesChecklists).
