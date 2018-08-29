@@ -1,4 +1,4 @@
-The source data is a **file with species checklist data** you want to use as input for your Darwin Core mapping and thus the basic ingredient of our recipe. Source data could be a file you started from scratch, digitized from a publication or received from someone else.
+The source data is a **file with species checklist data** you want to use as input for your Darwin Core mapping and thus the basic _ingredient_ of our recipe. Source data could be a file you started from scratch, digitized from a publication or received from someone else.
 
 ## Where is it located?
 
