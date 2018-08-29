@@ -1,4 +1,4 @@
-The R Markdown is a **file with the R code and documentation** to transform your source data to a Darwin Core checklist. It is core functionality of the recipe and acts as executable instructions for your mapping. This is the file you will have to adapt the most. We also call it the "mapping script".
+The R Markdown is a **file with the R code and documentation** to transform your source data to a Darwin Core checklist. It is core functionality of the recipe and acts as executable _instructions_ for your mapping. This is the file you will have to adapt the most. We also call it the "mapping script".
 
 ## R Markdown?
 
