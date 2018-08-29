@@ -15,7 +15,7 @@ If you want to make your source data part of your repository, place it in the `d
     species B | locality X | present
 
 - Is where you manage the data. That is not always possible (e.g. if you got the file from someone else), but the shorter you keep the flow from where you manage the data to what you use as input for Darwin Core mapping, the better. At least, try to keep the structure of the source data the same between updates.
-- Is not altered for Darwin Core. We'll do that in the [[mapping script|R Markdown]]. Keep your source data raw.
+- Is not altered for Darwin Core. You will do that in the [[mapping script|R Markdown]]. Keep your source data raw.
 
 ## Template for source data
 
