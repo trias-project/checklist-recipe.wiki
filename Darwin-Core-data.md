@@ -1,5 +1,28 @@
-Should contain more details about Darwin Core, taxon core and distribution extension.
+Following a recipe usually ends up with a hopefully tasty dinner: our dinner is a bunch of text files containing [checklist Darwin Core data](https://www.gbif.org/dataset-classes). In this recipe we focus on producing the two most important components of 
 
-Checklist data is one of the four dataset classes [supported by GBIF](https://www.gbif.org/dataset-classes):
+Any Darwin Core-compliant checklist is composed of: 
+1. Taxon Core (required)
+2. Extensions (distribution extension, description extensions, ...)
 
-> Datasets can also provide a catalogue or list of named organisms, or taxa. While they may include additional details like local species names or specimen citations, these ‘checklists’ typically categorize information along taxonomic, geographic, and thematic lines, or some combination of the three. For example, a dataset that catalogues the Red Listed molluscs of Seychelles has distinct elements of taxonomy (the phylum Mollusca), geography (the island nation of Seychelles) and theme (species deemed imperiled by IUCN experts). Checklists function as a rapid summary or baseline inventory of taxa in a given context.
+## Taxon Core
+
+Taxon Core is the only mandatory file. It contains: 
+
+> The category of information pertaining to taxonomic names, taxon name usages, or taxon concepts.
+
+Typical fields are
+
+The full list of terms with definitions and examples can be found [here](https://tools.gbif.org/dwca-validator/extension.do?id=dwc:Taxon).
+
+## Distribution extension
+
+Distribution extension contains the geographic distribution of the taxa.
+
+In addition to `taxonID`, which is essential to link distribution information to the taxa in `taxon core`, the typical terms in distribution extension are:
+1. `locality`
+2. `countryCode`
+3. `occurrenceStatus`
+4. `threatStatus` (in case of endangered species)
+5. `establishmentMeans`
+
+The full list of terms with definitions and examples can be found [here](https://tools.gbif.org/dwca-validator/extension.do?id=gbif:Distribution).
