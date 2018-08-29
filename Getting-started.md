@@ -65,7 +65,7 @@ Convinced? Here's how to setup the recipe on your computer.
 
 ### Create your checklist repository
 
-1. Go to <https://classroom.github.com/a/eXxaGERa> to create a repository based on the [`checklist-recipe`](https://github.com/trias-project/checklist-recipe).
+1. Go to <https://classroom.github.com/a/qyBa92QS> to create a repository based on the [`checklist-recipe`](https://github.com/trias-project/checklist-recipe).
 
     Note: Although the repository will be created under the organization [trias-project](https://github.com/trias-project), you will have full admin rights to it. That means you will be able to [transfer](https://help.github.com/articles/transferring-a-repository-owned-by-your-personal-account/#transferring-a-repository-to-another-user-account-or-to-an-organization) it to your own GitHub account if you want.
 
@@ -95,7 +95,9 @@ Note: to later open the project in RStudio, browse to the repository directory o
    Note: if you get a `Updating Loaded Packages` warning, click `No` to not restart the R session.
 
 2. Then in `Files` pane, go to `src` directory and open `dwc_mapping.Rmd`
-3. In the header menu of the open file, click `Run > Run All` to run the mapping code. ![RMarkdown_run_all](https://farm2.staticflickr.com/1863/30422108388_c0f7fc7835_z.jpg)
+3. In the header menu of the open file, click `Run > Run All` to run the mapping code.
+
+    ![RMarkdown_run_all](https://farm2.staticflickr.com/1863/30422108388_c0f7fc7835_z.jpg)
 
 If the script was able to run without problems, you are all set! 🎉 Nothing has changed in the output data though (you just overwrote it with the same data), because neither the [[script|R Markdown]] or [[source data]] were adapted. To understand the basics and the different sections of the mapping script, take a look at the other sections of this wiki.
 
