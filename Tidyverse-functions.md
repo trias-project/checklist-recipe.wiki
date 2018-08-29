@@ -2,22 +2,20 @@ In our mapping script, we try to stick to the `tidyverse` R package when using *
 
 ## A quick word about piping
 
-Piping means using the _pipe operator_ `%>%`, shortly called _pipe_. Its usage is straightforward and highly increases code readability.
-
-`input_data %>% function(params)` is  a [shorter and more readable way](https://datacarpentry.org/R-ecology-lesson/03-dplyr.html#pipes) of writing `function(input_data, params)`
-
-Pipe lets you take the output of one function and send it directly to the next:
+Piping means using the _pipe operator_ `%>%` or _pipe_. It is easy to use and highly increases the readability of your code:
 
 ```r
-input_data %>% 
-  function1(params1) %>% 
-  function2(params2)
+# Take the dataframe "taxon", group the values of the column "input_kingdom" and show a count for each unique value
+taxon %>%
+  group_by(input_kingdom) %>%
+  count()
 ```
 
-perfectly equivalent of classic R nested functions: 
+Is a much [more readable way](https://datacarpentry.org/R-ecology-lesson/03-dplyr.html#pipes) than the classic approach of nesting functions:
 
 ```r
-function2(function1(input_data, params1), params2)
+# Take the dataframe "taxon", group the values of the column "input_kingdom" and show a count for each unique value
+count(group_by(taxon, input_kingdom))
 ```
 
 ## mutate()
