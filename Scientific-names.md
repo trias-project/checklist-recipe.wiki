@@ -2,11 +2,11 @@ Scientific names follow nomenclatural rules, mainly governed by the [ICZN](https
 
 ## GBIF name parser
 
-Rather than manually verifying if names in a dataset are well-formed, we can use the [GBIF name parser](https://www.gbif.org/tools/name-parser) to do that automatically. `rgbif` provides a function `parsenames()` to interact with the GBIF name parser:
+Rather than manually verifying if names in a dataset are well-formed, you can use the [GBIF name parser](https://www.gbif.org/tools/name-parser) to do that automatically. `rgbif` provides a function `parsenames()` to interact with the GBIF name parser:
 
 ```R
 parsed_names <- input_data %>%
-  distinct(input_scientific_name) %>% # Remove duplicate names: we only need to parse each name once
+  distinct(input_scientific_name) %>% # Remove duplicate names: you only need to parse each name once
   pull() %>%                          # Transform dataframe to vector: parsenames() needs a vector of names
   rgbif::parsenames()                 # Parse names
 ```
