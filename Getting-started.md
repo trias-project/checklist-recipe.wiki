@@ -38,7 +38,7 @@ The recipe has a functional workflow out of the box:
 
 > `data/raw/checklist.xlsx` → `src/dwc_mapping.Rmd` → `data/processed/taxon.csv` & `data/processed/distribution.csv`
 
-* `checklist.xlsx` contains some dummy source data to show the functionality of the workflow. It will only be useful if you update it with your own data or replace it with another file (Excel or other). Note that updating or replacing the source data (file) will have consequences for the `dwc_mapping.Rmd` script: both or closely interlinked. See [[source data]].
+* `checklist.xlsx` contains some dummy source data to show the functionality of the workflow. It will only be useful if you update it with your own data or replace it with another file (Excel or other). Note that updating or replacing the source data (file) will have consequences for the `dwc_mapping.Rmd` script: both are closely interlinked. See [[source data]].
 * `dwc_mapping.Rmd` contains functional mapping code, but the output files `data/processed/taxon.csv` & `data/processed/distribution.csv` are mostly nonsense. Only by adapting the mapping script you will get proper Darwin Core files. See [[R Markdown]].
 
 ### Files for GitHub
