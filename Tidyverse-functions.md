@@ -1,4 +1,4 @@
-Tidyverse functions are part of the [`tidyverse`](https://www.tidyverse.org/) collection of R packages. These functions work well together, keep the code readable and are good for **exploring and transforming data**, which is why we try to stick to only using these _utensils_ in our mapping script. For mapping data to Darwin Core, we noticed you can mostly get by with just three functions: `mutate()`, `recode()` and `case_when()`, which are discussed below. To learn more about the other Tidyverse functions used in the [[mapping script|R Markdown]], check the [tidyverse documentation]() or type `?function_name` in your R Studio console.
+Tidyverse functions are part of the [`tidyverse`](https://www.tidyverse.org/) collection of R packages. These functions work well together, keep the code readable and are good for **exploring and transforming data**, which is why we try to stick to only using these _utensils_ in our mapping script. For mapping data to Darwin Core, we noticed you can mostly get by with just three functions: `mutate()`, `recode()` and `case_when()`, which are discussed below. To learn more about the other Tidyverse functions used in the [[mapping script|R Markdown]], type `?function_name` in your R Studio console or check the documentation of the [tidyverse packages](https://www.tidyverse.org/packages/).
 
 ## A quick word about piping
 
@@ -20,7 +20,7 @@ count(group_by(taxon, input_kingdom))
 
 ## mutate()
 
-[`mutate()`]() adds or updates a column to your dataframe. We use it to **add a new Darwin Core term** to our data frame and populate it with one or more values. To allow comparison between the source data and the Darwin Core terms, we do not _update_ columns.
+[`mutate()`](https://dplyr.tidyverse.org/reference/mutate.html) adds or updates a column to your dataframe. We use it to **add a new Darwin Core term** to our data frame and populate it with one or more values. To allow comparison between the source data and the Darwin Core terms, we do not _update_ columns.
 
 The basic code for `mutate()` looks like this:
 
@@ -70,7 +70,7 @@ The range of possibilities and bugs (i.e. the example above will create odd valu
 
 ## recode()
 
-[`recode()`]() replaces _specific_ input values with a new, altered values in a one-to-one mapping. It is useful for correcting specific typos or mapping values to controlled vocabularies. The basic code is:
+[`recode()`](https://dplyr.tidyverse.org/reference/recode.html) replaces _specific_ input values with a new, altered values in a one-to-one mapping. It is useful for correcting specific typos or mapping values to controlled vocabularies. The basic code is:
 
 ```r
 input_data %<>% mutate(darwin_core_term = recode(input_column,
@@ -114,7 +114,7 @@ In the above example we map our `input_rankmarker` to the [GBIF vocabulary for t
 
 ## case_when()
 
-[`case_when`]() allows to assign values based on _conditions_, rather than _specific_ values used for `recode()`. It is useful when the mapping of a term depends on multiple input values. The basic code is:
+[`case_when`](https://dplyr.tidyverse.org/reference/case_when.html) allows to assign values based on _conditions_, rather than _specific_ values used for `recode()`. It is useful when the mapping of a term depends on multiple input values. The basic code is:
 
 ```r
 input_data %<>% mutate(darwin_core_term = case_when(
