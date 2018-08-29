@@ -21,6 +21,8 @@ File | Status | Description
 `meta.xml` | Required | Metadata file defining the structure and relationships between the core and any extensions. Can be automatically produced by the [IPT](https://www.gbif.org/ipt).
 `eml.xml` | Required | Metadata file describing the dataset. Can be automatically produced by the [IPT](https://www.gbif.org/ipt).
 
+For detailed information on how to publish a Darwin Core Archive checklist, see [Best Practices in Publishing Species Checklists](https://github.com/gbif/ipt/wiki/BestPracticesChecklists) and the quick introduction to publishing [Checklist data](https://github.com/gbif/ipt/wiki/checklistData).
+
 ## Creating Darwin Core checklist data
 
 The checklist recipe is set up to create the files `taxon.csv` (see [[Taxon core]]) and `distribution.csv` (see [[Distribution extension]]). See [[Publishing data]] how to upload those in the IPT (where you'll also create `meta.xml` and `eml.xml`).
