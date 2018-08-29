@@ -18,4 +18,4 @@ term | mapping | example
 [taxonRank](http://rs.tdwg.org/dwc/terms/taxonRank) | [vocabulary](https://rs.gbif.org/vocabulary/gbif/rank_2015-04-24.xml) (see [[Taxon ranks]]) | `species`
 [nomenclaturalCode](http://rs.tdwg.org/dwc/terms/nomenclaturalCode) | abbreviation, static | `ICZN`
 
-For the full list of terms and definitions, see [Darwin Core Taxon](https://rs.gbif.org/core/dwc_taxon_2015-04-24.xml).
+For the full list of terms and definitions, see [Darwin Core Taxon](https://rs.gbif.org/core/dwc_taxon_2015-04-24.xml). For detailed information on how to publish a Darwin Core Archive checklist, see [Best Practices in Publishing Species Checklists](https://github.com/gbif/ipt/wiki/BestPracticesChecklists).
