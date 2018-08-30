@@ -2,7 +2,7 @@ The source data is a **file with species checklist data** you want to use as inp
 
 ## Where is it located?
 
-If you want to make your source data part of your repository, place it in the `data/raw` directory. We already added a file `checklist.xlsx` as an example. Of course, you are welcome to use any other file or format and figure out how to import it in R (we recommend the R package [`readr`](https://readr.tidyverse.org/)).
+If you want to make your source data part of your repository, place it in the `data/raw` directory. We already added a file `checklist.xlsx` as an example. Of course, you are welcome to use any other file or format and figure out how to import it in R (we recommend the R package [`readr`](https://readr.tidyverse.org/) for text files).
 
 ## Good source data
 
