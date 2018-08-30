@@ -14,21 +14,21 @@ It is strongly suggested to commit often and make sure each commit links to a sp
 
 1. Stage the new file with checkbox and click `Commit`.
 
-![Add image git_step2.png](https://farm2.staticflickr.com/1888/44271251591_34c74e8ef7_z.jpg)
+    ![Add image git_step2.png](https://farm2.staticflickr.com/1888/44271251591_34c74e8ef7_z.jpg)
 
 2. Add a commit message and click `Commit`. The commit message is composed of a title and an optional description, divided by an empty line.
 
-![Add image git_step3.png](https://farm2.staticflickr.com/1859/42463365620_55811c7d16_z.jpg)
+    ![Add image git_step3.png](https://farm2.staticflickr.com/1859/42463365620_55811c7d16_z.jpg)
 
 ### Change existing file
 
-3. Stage the changed file and click `Commit`.
+1. Stage the changed file and click `Commit`.
 
-![Add image git_step4.png](https://farm2.staticflickr.com/1851/42463365730_ed925b7beb_z.jpg)
+    ![Add image git_step4.png](https://farm2.staticflickr.com/1851/42463365730_ed925b7beb_z.jpg)
 
-4. Add a commit message and click `Commit`.
+2. Add a commit message and click `Commit`.
 
-![Add image git_step5.png](https://farm2.staticflickr.com/1850/42463366240_4c39feedd0_z.jpg)
+    ![Add image git_step5.png](https://farm2.staticflickr.com/1850/42463366240_4c39feedd0_z.jpg)
 
 ## Push the changes to GitHub
 
