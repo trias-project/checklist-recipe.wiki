@@ -60,29 +60,21 @@ Convinced? Here's how to setup the recipe on your computer.
 ## What you need first
 
 - **GitHub account**: [create one](https://github.com) if don't have one yet
+- **GitHub Desktop**: [download](https://desktop.github.com/) and install it on your computer
 - **RStudio**: [download](https://www.rstudio.com/products/rstudio/download/#download) and install it on your computer
-- **git**: [install and use it with RStudio](https://jennybc.github.io/2014-05-12-ubc/ubc-r/session03_git.html)
+
+If you are familiar with git, you can also [use it directly in RStudio](https://jennybc.github.io/2014-05-12-ubc/ubc-r/session03_git.html), rather than installing GitHub Desktop.
 
 ### Create your checklist repository
 
-1. Go to <https://classroom.github.com/a/qyBa92QS> to create a repository based on the [`checklist-recipe`](https://github.com/trias-project/checklist-recipe).
-
-    Note: Although the repository will be created under the organization [trias-project](https://github.com/trias-project), you will have full admin rights to it. That means you will be able to [transfer](https://help.github.com/articles/transferring-a-repository-owned-by-your-personal-account/#transferring-a-repository-to-another-user-account-or-to-an-organization) it to your own GitHub account if you want.
-
-2. Once done, copy the URL of your repository, e.g. `https://github.com/trias-project/checklist-peterdesmet`
+1. Go to <https://github.com/trias-project/checklist-recipe>.
+2. In the top right, click [`Fork`](https://help.github.com/articles/fork-a-repo/#fork-an-example-repository). This will create a copy of the `checklist-recipe` repository under your GitHub account.
 
 ### Download and open your repository in RStudio
 
-1. Open RStudio on your computer
-2. From the menu, go to `File > New Project...`
-3. Choose `Version Control > Git`
-4. Fill out:
-    - `Repository URL`: paste your URL
-    - `Project directory name`: type `checklist-recipe`
-    - `Create project as subdirectory of`: browse to where you want to download your repository
-5. And `Create Project`
-
-Note: to later open the project in RStudio, browse to the repository directory on your computer and open `checklist-recipe.Rproj`.
+1. In your newly created repository at `https://github.com/your_username/checklist-recipe`, click the green `Clone or download` button and select [`Open in desktop`](https://help.github.com/desktop/guides/contributing-to-projects/cloning-a-repository-from-github-to-github-desktop/). This will open GitHub Desktop and download the repository files to your computer.
+2. In GitHub Desktop select `Repository` > `Show in Explorer` (PC) / `Show in Finder` (Mac) from the top menu.
+3. In your file browser, open the `checklist-recipe` directory and doubleclick `checklist-recipe.Rproj` to open the checklist recipe in RStudio.
 
 ### Run code
 
