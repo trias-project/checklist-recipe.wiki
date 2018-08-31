@@ -10,6 +10,10 @@ Our recipe is based on experience we gained by publishing checklist data for the
 
 ### ☞ [[Getting started]] 
 
+## Introduction video
+
+[Introduction video](https://www.youtube.com/watch?v=9PyNIUeAsqM) created for the [2018 Ebbe Nielsen Challenge](https://www.gbif.org/news/1GQURfK5jS4Iq4O06Y0EK4/2018-gbif-ebbe-nielsen-challenge-seeks-open-data-innovations-for-biodiversity).
+
 ## Contributors
 
 - Lien Reyserhove
