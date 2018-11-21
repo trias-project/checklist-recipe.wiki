@@ -13,7 +13,7 @@ Our recipe is based on experience we gained by publishing checklist data for the
 ## Related material
 
 - [Introduction video](https://www.youtube.com/watch?v=9PyNIUeAsqM) created for the [2018 Ebbe Nielsen Challenge](https://www.gbif.org/news/1GQURfK5jS4Iq4O06Y0EK4/2018-gbif-ebbe-nielsen-challenge-seeks-open-data-innovations-for-biodiversity).
-- [Announcement](https://www.gbif.org/news/4TuHBNfycgO4GEMOKkMi4u/six-winners-top-the-2018-ebbe-nielsen-challenge) of the checklist recipe winning the 2018 Ebbe Nielsen Challenge.
+- [Announcement](https://www.gbif.org/news/4TuHBNfycgO4GEMOKkMi4u/six-winners-top-the-2018-ebbe-nielsen-challenge) of the checklist recipe **winning the 2018 Ebbe Nielsen Challenge**.
 - [Blog post](https://ropensci.org/blog/2018/11/20/checklist-recipe/) written for the rOpenSci blog, highlighting some of the techniques and tools we used for the recipe.
 
 ## Contributors
