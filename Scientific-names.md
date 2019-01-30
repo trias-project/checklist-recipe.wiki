@@ -6,7 +6,7 @@ Rather than manually verifying if names in a dataset are well-formed, you can us
 
 ```R
 parsed_names <- input_data %>%
-  distinct(input_scientific_name) %>% # Remove duplicate names: you only need to parse each name once
+  distinct(scientific_name) %>% # Remove duplicate names: you only need to parse each name once
   pull() %>%                          # Transform dataframe to vector: parsenames() needs a vector of names
   rgbif::parsenames()                 # Parse names
 ```
