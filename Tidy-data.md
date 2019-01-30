@@ -15,17 +15,3 @@ input_data %<>% remove_empty("rows")
 ```
 
 More cleaning steps could be necessary depending on the specific checklist.
-
-## Prefixing column names with `input_`
-
-During mapping, you will add new Darwin Core terms as columns. To avoid name clashes between the names of the source columns and the added Darwin Core columns, you should prefix the source column names with `input_`:
-
-```r
-colnames(input_data) <- paste0("input_", colnames(input_data))
-```
-
-That way, a source column named `locality` becomes `input_locality` and can never be accidentally overwritten by the Darwin Core term column `locality`. Having a common prefix for all source columns makes it also easier to remove them all at once, once your mapping is done:
-
-```r
-taxon %<>% select(-starts_with("input_"))
-```
