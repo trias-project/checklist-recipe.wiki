@@ -16,10 +16,10 @@ For `taxonID`s specifically, you should use the scientific name _and_ the kingdo
 vdigest <- Vectorize(digest)
 
 # Generate taxonID as a combination of my_dataset_shortname + taxon + hash
-input_data %<>% mutate(input_taxon_id = paste(
+input_data %<>% mutate(taxon_id = paste(
   "my_dataset_shortname", # e.g. "alien-fishes-checklist"
   "taxon",
-  vdigest(paste(input_scientific_name, input_kingdom), algo = "md5"), # base hash on scientific_name and kingdom
+  vdigest(paste(scientific_name, kingdom), algo = "md5"), # base hash on scientific_name and kingdom
   sep = ":"
 ))
 ```
