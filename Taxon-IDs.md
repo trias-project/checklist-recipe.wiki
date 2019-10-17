@@ -8,7 +8,7 @@ GBIF uses the `taxonID` to assess if a (re)published taxon is a new one or one t
 
 `taxonID`s can be generated using the hash function `digest::digest()`. It will create a randomized code of fixed length from an input value. For a given input value, the code will always be the same and always be unique.
 
-For `taxonID`s specifically, you should use the scientific name _and_ the kingdom as input values. That way, each scientific name gets a unique code and you don't create the same `taxonID` for [hemihomonyms](https://en.wikipedia.org/wiki/Homonym_(biology)#Hemihomonyms). We also advice to prepend the code with `my_dataset_shortname:taxon:` so the `taxonID` is more likely to be globally unique and it is origin is more easily identifiable.
+For `taxonID`s specifically, you should use the scientific name _and_ the kingdom as input values. That way, each scientific name gets a unique code and you don't create the same `taxonID` for [hemihomonyms](https://en.wikipedia.org/wiki/Homonym_(biology)#Hemihomonyms). We also advice to prepend the code with `my_dataset_shortname:taxon:` so the `taxonID` is more likely to be globally unique and its origin is more easily identifiable.
 
 ```r
 # digest() doesn't work with vectors (it just returns a single value), 
