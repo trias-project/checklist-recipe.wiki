@@ -9,7 +9,7 @@ rgbif::parsenames(c(
     "Leucosolenia botryoides", 
     "Leucosolenia botryoides var. variabilis (Haeckel, 1870)", 
     "Synchaeta lakowitziana", 
-    "Synchaeta lakowitziana subsp. arctica De Smet, 1930") %>%
+    "Synchaeta lakowitziana subsp. arctica De Smet, 1930")) %>%
   select(rankmarker)
 ```
 
