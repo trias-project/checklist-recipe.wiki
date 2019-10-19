@@ -68,7 +68,7 @@ If you are familiar with git, you can also [use it directly in RStudio](https://
 ### Create your checklist repository
 
 1. Go to <https://github.com/trias-project/checklist-recipe>.
-2. In the top right, click [`Fork`](https://help.github.com/articles/fork-a-repo/#fork-an-example-repository). This will create a copy of the `checklist-recipe` repository under your GitHub account.
+2. In the top right, click `Use this template`. This will create a copy of the `checklist-recipe` repository under your GitHub account.
 
 ### Download and open your repository in RStudio
 
@@ -81,7 +81,7 @@ If you are familiar with git, you can also [use it directly in RStudio](https://
 1. You will use a number of R packages, which you will need to install first. Copy/paste the following in your R Studio Console:
 
     ```r
-    install.packages(c("tidyverse", "magrittr", "here", "janitor", "readxl", "digest", "rgbif"))
+    install.packages(c("tidyverse", "tidylog", "magrittr", "here", "janitor", "readxl", "digest", "rgbif"))
     ```
 
    Note: if you get a `Updating Loaded Packages` warning, click `No` to not restart the R session.
