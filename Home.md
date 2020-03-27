@@ -16,11 +16,9 @@ Our recipe is based on experience we gained by publishing checklist data for the
 - [Announcement](https://www.gbif.org/news/4TuHBNfycgO4GEMOKkMi4u/six-winners-top-the-2018-ebbe-nielsen-challenge) of the checklist recipe **winning the 2018 Ebbe Nielsen Challenge**.
 - [Blog post](https://ropensci.org/blog/2018/11/20/checklist-recipe/) written for the rOpenSci blog, highlighting some of the techniques and tools we used for the recipe.
 
-## Contributors
+## Citation
 
-- Lien Reyserhove
-- Damiano Oldoni
-- Peter Desmet
+> Reyserhove L, Oldoni D, Desmet P (2018) Checklist recipe: a template for reproducible standardization of species checklist data. https://github.com/trias-project/checklist-recipe
 
 ## License
 
