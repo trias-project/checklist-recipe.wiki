@@ -18,7 +18,7 @@ Our recipe is based on experience we gained by publishing checklist data for the
 
 ## Citation
 
-> Reyserhove L, Oldoni D, Desmet P (2018) Checklist recipe: a template for reproducible standardization of species checklist data. https://github.com/trias-project/checklist-recipe
+> Reyserhove L, Oldoni D, Desmet P (2018) Checklist recipe: a template for reproducible standardization of species checklist data. https://github.com/trias-project/checklist-recipe/wiki
 
 ## License
 
