@@ -17,7 +17,7 @@ Skip this step completely if you have created your checklist dataset on the IPT 
 ### Linking or uploading data
 
 1. Go to the overview page of your resource (it will look [like this](https://github.com/gbif/ipt/wiki/IPT2ManualManageResources.wiki#resource-overview)).
-2. Under **Source data** click `URL` and add the raw GitHub URL of the `taxon.csv` file (e.g. `https://raw.githubusercontent.com/trias-project/checklist-recipe/main/data/processed/taxon.csv`) and click `Add`. Alternatively, you can upload the file from your computer. Click `Yes` to overwrite a previously uploaded (and now updated) file if applicable.
+2. Under **Source data** click `URL` to link your [[Darwin Core data]] files on GitHub with the IPT. The URL you should provide is the one to the raw file, e.g. `https://raw.githubusercontent.com/trias-project/checklist-recipe/main/data/processed/taxon.csv`. The name will be taken automatically from the name of your file. Alternatively, you can upload the file from your computer. Click `Yes` to overwrite a previously uploaded (and now updated) file if applicable.
 3. `Save` the linked or uploaded file.
 
 Repeat the process for any of the extension file(s) you have on your computer.
