@@ -4,7 +4,7 @@ You have likely started to change the content of this repository in order to use
 
 ## Commit your changes
 
-All modified, added or removed files are listed in the left pane in the `Changes` tab. Select the changes you want to commit by checking the box aside, write the commit title in the `Summary` field and push the button `Commit to master`.
+All modified, added or removed files are listed in the left pane in the `Changes` tab. Select the changes you want to commit by checking the box aside, write the commit title in the `Summary` field and push the button `Commit to main` (or `master`).
 
 ![commit](https://farm2.staticflickr.com/1860/44372923061_be1b0558e7_z.jpg)
 
